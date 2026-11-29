@@ -10,7 +10,7 @@
 
 <br>
 
-![GitHub Profile Collage](rshaz2713-github-profile-collage.png)
+![GitHub Profile Collage](rshaz2713-github-profile-collage.svg)
 
 <hr>
 
